@@ -32,7 +32,7 @@ html = html.replace(original_switcher, portfolio_switcher)
 nav_brand_original = '''<div class="logo-banner-w"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 101 17" fill="none" class="svg _wf-logo">'''
 nav_brand_new = '''<div class="logo-banner-w" style="display:flex; align-items:center; gap:16px;">
   <a href="#hero" style="text-decoration:none; color:inherit; display:flex; align-items:center; gap:10px;">
-    <span style="font-family:'Anton',sans-serif; font-size:22px; letter-spacing:0.04em; color:currentColor; text-transform:uppercase;">ALEX MORGAN</span>
+    <span style="font-family:'Anton',sans-serif; font-size:22px; letter-spacing:0.04em; color:currentColor; text-transform:uppercase;">ESHWAR YADAV</span>
     <span style="font-family:'Worksans',sans-serif; font-size:10px; font-weight:600; padding:3px 8px; border-radius:99px; background:rgba(16,205,0,0.18); border:1px solid rgba(16,205,0,0.35); color:#10CD00; letter-spacing:0.06em; text-transform:uppercase;">FULL STACK DEV</span>
   </a>
   <div class="x-divider" style="opacity:0.3;">/</div>
